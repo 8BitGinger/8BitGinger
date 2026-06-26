@@ -88,7 +88,6 @@ const Success = [determination, hard work, and vision]
 
 <!-- [![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)]()
 [![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)]() -->
-<!-- [![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)]() -->
 <!-- [![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)]()
 [![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)]()
 [![Three.js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)]()
@@ -120,9 +119,9 @@ const Success = [determination, hard work, and vision]
 
 #### <span style="color:yellow"> **_Full List of current projects can be viewed on Portfolio!_** </span>
 
-### Gumshoe RPG **_Detective Noir RPG_**
+### RyFi Music **_Music Streaming Service_**
 
-[![screenshot](./screenshots/gumshoe-RM.png)](https://gumshoerpg.com)
+[![screenshot](./screenshots/recordLogo.png)](https://ryfimusic.com)
 
 <details closed>
 <summary>Click Here to see more!</summary>
@@ -130,25 +129,18 @@ const Success = [determination, hard work, and vision]
 
 Click the image to view the live project!
 
+### Gumshoe RPG **_Detective Noir RPG_**
+
+[![screenshot](./screenshots/gumshoe-RM.png)](https://gumshoerpg.com)
+
 ### Social Up **_AI Powered Social Media Content Upscaler_**
 
 [![screenshot](./screenshots/socialUp-RM.png)](https://social-up.vercel.app/)
-
-### Social Eyes **_The Anti-Social Media_**
-
-[![screenshot](./screenshots/socialEyes-RM.png)](https://antisocialeyes.onrender.com/)
 
 ### AI Image Generator **_Text to Image Generator OpenAI_**
 
 [![screenshot](./screenshots/aiGen-RM.png)](https://aigen-dth3.onrender.com/)
 
-### Weekly Moodal **_Mental Health Tracker_**
-
-[![screenshot](./screenshots/moodal-RM.png)](https://jameslwilson364.github.io/weeklyMoodal/)
-
-### Workforce Manager **_Back-End CRM_**
-
-[![screenshot](./screenshots/workforce-RM.png)](https://8bitginger.github.io/workforceManager/)
 
 </details>
 
