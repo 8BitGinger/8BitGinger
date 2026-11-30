@@ -1,170 +1,143 @@
-# **Ryan J. <span style="color:dodgerblue"> Fann </span>**
+<div align="center">
 
-### <a href="#contact"> 👾 <span style="color:orange"> **_8BitGinger_** </span> </a>
-
-```
+<a href="https://8bitginger.com"><img src="./screenshots/8bitWallpaper.webp" alt="8BitGinger banner" width="100%"></a>
 
 
-const Success = [determination, hard work, and vision]
+# Ryan J. Fann · 8BitGinger
 
-```
+**IT Engineer · Full-Stack Developer · Music Producer · Game Maker**
 
-[![Banner](./screenshots/8bitWallpaper.png)](https://8BitGinger.com)
+_Lubbock, Texas: keeping the broadcast running by day, building and producing at night._
 
-## 😎 About Me
+[![8bitginger.com](https://img.shields.io/badge/8bitginger.com-Press_Start-ff8c00?style=for-the-badge)](https://8bitginger.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ryanfanntastic/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@8BitGinger)
+[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/artist/1Glm89iS2kmOQbqHhrEtOd)
+[![Apple Music](https://img.shields.io/badge/Apple_Music-FA243C?style=for-the-badge&logo=applemusic&logoColor=white)](https://music.apple.com/us/artist/8bitginger/6790270313)
+[![X](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/the8BitGinger)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@8BitGinger)
 
-> ### IT and Web Maestro!
->
-> Web Creator and Developer with Experience in Network and IT management
->
-> <span style="color:green"> <br> **_and a strong non-technical background in_** </span>
->
-> <li>Management</li>
-> <li>Customer Service</li>
-> <li>Sales</li>
-> <br>
-
-#### Currently loving it as an IT Admin and Engineer at Nexstar Stations KAMC28 and KLBK13 in Lubbock, Texas
-
-[![twinjobsIcon](./screenshots/twinJobs.jpg)](https://www.linkedin.com/in/ryanfanntastic/)
-
-#### Completed the UTSA Full Stack Web Development Program [![EdEx](https://img.shields.io/badge/Edx-193A3E?style=for-the-badge&logo=edx&logoColor=white)](https://bootcamp.utsa.edu/coding/landing-b5a/?s=Google-Brand_Tier-1_&dki=Learn%20Coding%20and%20More%20Online&pkw=%2But%20%2Bsan%20%2Bantonio%20%2Bcoding&pcrid=464375785329&pmt=b&utm_source=google&utm_medium=cpc&utm_campaign=GGL%7CUT-SAN-ANTONIO%7CSEM%7CCODING%7C-%7COFL%7CTIER-1%7CALL%7CBRD%7CBMM%7CCore%7CGeneral&utm_term=%2But%20%2Bsan%20%2Bantonio%20%2Bcoding&s=google&k=%2But%20%2Bsan%20%2Bantonio%20%2Bcoding&utm_adgroupid=108681621083&utm_locationphysicalms=9028005&utm_matchtype=b&utm_network=g&utm_device=c&utm_content=464375785329&utm_placement=&gad_source=1&gclid=Cj0KCQjwwMqvBhCtARIsAIXsZpa7GHpSLYE-gr0cu5473O8gvKw7f1UQzreP2ZFJIjCDqbEQl_oglDQaAoAXEALw_wcB&gclsrc=aw.ds)
-
-#### Quarantined by working as one Apples At Home Chat Support Representatives
+</div>
 
 ---
 
-## ⚡ Key Skills
+## ▶ Press Start
 
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)]()
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)]()
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)]()
-[![CSS](https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white)]()
-[![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)]()
-[![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)]()
-[![Express.js](https://img.shields.io/badge/Express-000000.svg?style=for-the-badge&logo=Express&logoColor=white)]()
-[![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)]()
-[![jQuery](https://img.shields.io/badge/jQuery-0769AD.svg?style=for-the-badge&logo=jQuery&logoColor=white)]()
-[![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)]()
-[![Sequelize.js](https://img.shields.io/badge/sequelize-323330?style=for-the-badge&logo=sequelize&logoColor=blue)]()
-[![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)]()
-[![Jest](https://img.shields.io/badge/Jest-323330?style=for-the-badge&logo=Jest&logoColor=white)]()
-[![Postman](https://img.shields.io/badge/Postman-FF6C37.svg?style=for-the-badge&logo=Postman&logoColor=white)]()
-[![.env](https://img.shields.io/badge/.ENV-ECD53F.svg?style=for-the-badge&logo=dotenv&logoColor=black)]()
-[![Insomnia](https://img.shields.io/badge/Insomnia-4000BF.svg?style=for-the-badge&logo=Insomnia&logoColor=white)]()
-[![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)]()
-[![GitHub](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)]()
-[![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)]()
-[![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)]()
-[![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)]()
-[![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black)]()
-[![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)]()
-[![ESLint](https://img.shields.io/badge/eslint-3A33D1?style=for-the-badge&logo=eslint&logoColor=white)]()
-[![Prettier](https://img.shields.io/badge/prettier-1A2C34?style=for-the-badge&logo=prettier&logoColor=F7BA3E)]()
-[![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)]()
-[![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)]()
-[![Handlebars.js](https://img.shields.io/badge/Handlebars%20js-f0772b?style=for-the-badge&logo=handlebarsdotjs&logoColor=black)]()
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)]()
-[![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)]()
-[![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)]()
-[![MaterialUI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)]()
-[![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)]()
-[![JSON Web Tokens](https://img.shields.io/badge/json%20web%20tokens-323330?style=for-the-badge&logo=json-web-tokens&logoColor=pink)]()
-[![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue)]()
-[![SemanticUI](https://img.shields.io/badge/semantic%20ui%20react-35BDB2?style=for-the-badge&logo=semanticuireact&logoColor=white)]()
-[![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql)]()
-[![Bulma](https://img.shields.io/badge/bulma-00D0B1?style=for-the-badge&logo=bulma&logoColor=white)]()
-[![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)]()
-[![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)]()
-[![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)]()
-[![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)]()
-[![Github Pages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white)]()
-[![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)]()
-[![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)]()
-[![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)]()
-[![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)]()
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
+_**I thrive on compiling something out of nothing, refactoring legacy tech into something new, and engineering interactive stories that only I could build.**_
 
+<div align="center" >
+<a href="https://8bitginger.com"><img src="./screenshots/twinJobs.webp" alt="8BitGinger banner" width="70%"></a>
+</div>
 
-<!-- [![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)]()
-[![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)]() -->
-<!-- [![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)]()
-[![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)]()
-[![Three.js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)]()
-[![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)]()
-[![Stripe](https://img.shields.io/badge/Stripe-626CD9?style=for-the-badge&logo=Stripe&logoColor=white)]()
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)]()
-[![Vue](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)]()
+## 📼 Now Playing
 
-
--->
+- 📡 **IT Engineer at KAMC 28 & KLBK 13**: one of a three-person engineering crew running station servers, networks, and broadcast systems
+- 🎙️ **Built several podcast studios from scratch** and the custom OBS tools behind it (timers, overlays, pre-show rig checks) including Multi Green Screen setups.  
+- 🎛️ **Building music tools for the browser**: a retro synth workstation and a full DAW, both running on the Web Audio API
+- 🎵 **Releasing music as 8BitGinger**: latest single _"Secret"_ from **Hidden Level**
+- 🎮 **Shipping games**: sci-fi strategy, 3D chess, top-down RPGs, and a 90s-style virtual pet
 
 ---
 
-<!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=8BitGinger&layout=compact&theme=blue-green)
+## 💿 Side A: Broadcast & Studio Tools
 
-![8BitGinger's GitHub stats](https://github-readme-stats.vercel.app/api?username=8BitGinger&show_icons=true&theme=blue-green) -->
+_Software I build and use on the job._
 
-## 🏫 Education
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**FX Wizard**](https://github.com/8BitGinger/FXWizard_v2) | Custom OBS plugin suite for scene control, visual effects, and real-time stream automation | OBS · WebSockets · Python |
+| [**OBS Show Timer**](https://github.com/8BitGinger/obsDisplayTimer) | Dockable OBS panel that runs a WebSocket-driven countdown for on-air talent | OBS · WebSockets |
+| [**Rig Check**](https://github.com/8BitGinger/rigcheck) | Read-only dashboard that confirms the studio is ready before recording | Node.js |
+| [**Backdrop Studio**](https://github.com/8BitGinger/motionDesignEngine) | Seeded procedural motion backgrounds (29 patterns) rendered to video for OBS | Canvas 2D · Remotion |
+| [**Oracle Deck**](https://github.com/8BitGinger/manifestationOracle) | OBS dock and fullscreen overlay for live card readings | JavaScript |
 
-1. Full Stack Web Development at UTSA attained 2024
-2. Bachelors of Business Administration attained 2011
-3. Diploma from Shallowater High School attained 2004
+## 🎶 Side B: Music & Audio
 
-## 📚 My Portfolio
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Neon Studio**](https://8bitginger.github.io/neonStudio/) | Zero-dependency retro-analog synth and multi-instrument workstation in the browser | Web Audio API · MediaRecorder |
+| [**RyFi Studio**](https://github.com/8BitGinger/ryfiStudio) | Browser DAW with canvas waveforms | React · Vite · Web Audio API |
+| [**RyFi Records**](https://www.ryfimusic.com/) | Label site for artists, releases, and streaming links | React · Firebase |
+| [**Lofi Mix Studio**](https://github.com/8BitGinger/lofiMusicVidMaker) | Builds multi-song lofi mixes for YouTube | Python |
+| [**Lyric Video Maker**](https://github.com/8BitGinger/lyricMaker) | Syncs lyrics to audio tracks to make lyric music videos | Python |
 
-[![My Portfolio](https://img.shields.io/static/v1?label=My&message=Portfolio&color=31a8ff&style=for-the-badge)](https://8BitGinger.com)
+## 🕹️ Bonus Tracks: Games
 
-## 🔭 Project Screenshots
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Helios Frontier**](https://stategygame.vercel.app/) | Turn-based 4X strategy for 2–4 factions in a procedurally generated star sector | JavaScript |
+| [**3D Sci-Fi Chess**](https://8bitginger.github.io/scifiChess/) | Holographic chess in deep space, where every capture plays a short cinematic | JavaScript · 3D |
+| [**Silver Order**](https://8bitginger.github.io/silverKnight/) | Top-down browser RPG: a silver knight against werewolves | JavaScript |
+| [**8BitGotchi**](https://8bitginger.github.io/8BitGotchi/) | A digital pet inspired by the T-Rex I had in the 90s | JavaScript |
+| [**Gumshoe RPG**](https://gumshoerpg.com/) | Noir detective TTRPG companion site with an interactive 3D scene | React · Spline |
 
-#### <span style="color:yellow"> **_Full List of current projects can be viewed on Portfolio!_** </span>
+## 🤖 Hidden Track: AI & Automation
 
-### RyFi Music **_Music Streaming Service_**
-
-[![screenshot](./screenshots/recordLogo.png)](https://ryfimusic.com)
-
-<details closed>
-<summary>Click Here to see more!</summary>
-<br>
-
-Click the image to view the live project!
-
-### Gumshoe RPG **_Detective Noir RPG_**
-
-[![screenshot](./screenshots/gumshoe-RM.png)](https://gumshoerpg.com)
-
-### Social Up **_AI Powered Social Media Content Upscaler_**
-
-[![screenshot](./screenshots/socialUp-RM.png)](https://social-up.vercel.app/)
-
-### AI Image Generator **_Text to Image Generator OpenAI_**
-
-[![screenshot](./screenshots/aiGen-RM.png)](https://aigen-dth3.onrender.com/)
-
-
-</details>
-
----
-
-<a id="contact"></a>
-
-## 📱 Contact Me
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**TerraCotta Bot**](https://github.com/8BitGinger/terracotta-bot) | Turns daily headlines into satirical dispatches from a clay world and renders 9:16 videos | JavaScript · OpenAI |
+| [**SocialUp↑**](https://social-up.vercel.app/) | Upscales social media content with AI | TypeScript · Gemini API |
+| [**Realm Weave**](https://8bitginger.github.io/realmWeave/) | Generates fantasy maps for worlds, continents, and kingdoms | JavaScript · Canvas |
 
 <div align="center">
 
-[![contactIcon](./screenshots/8bit-smallContact.png)](https://8bitginger.com)
+**All 30+ projects are on the [full tracklist at 8bitginger.com/projects](https://8bitginger.com/projects)**
 
-[![followMe](https://img.shields.io/github/followers/8BitGinger.svg?style=social&label=Follow&maxAge=2592000)](https://github.com/8BitGinger)
+</div>
 
-<p align="center">
+---
 
-[![madewithlove](http://ForTheBadge.com/images/badges/built-with-love.svg)](https://8BitGinger.com)
+## 🎚️ The Rig
 
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335.svg?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:ryan.fann@gmail.com)
-[![8BitGinger](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/8BitGinger)
-[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://twitter.com/the8bitginger)
-[![Slack](https://img.shields.io/badge/Slack-4A154B.svg?style=for-the-badge&logo=Slack&logoColor=white)](https://utsavirtfsfpt-gvi3942.slack.com/team/U05MCKH85D4)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryanfanntastic/)
+**Code**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-</p>
+**Data & Deploy**
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
+
+**Broadcast & Audio**
+![OBS Studio](https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Web Audio API](https://img.shields.io/badge/Web_Audio_API-8A2BE2?style=flat-square)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+
+**AI Toolkit**
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Suno](https://img.shields.io/badge/Suno-000000?style=flat-square&logo=suno&logoColor=white)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white)
+
+---
+
+## 📝 Liner Notes
+
+- 🎓 Full Stack Web Development, UTSA (2024)
+- 🎓 Bachelor of Business Administration (2011)
+- 🤝 Years in management, customer service, and sales before tech. I've worked the other side of the support desk.
+
+<div align="center">
+
+<br>
+
+<a href="https://8bitginger.com/contact"><img src="./screenshots/8bit-smallContact.png" alt="Contact 8BitGinger" width="120"></a>
+
+**[Collaborations, commissions, or just saying 👋](https://8bitginger.com/contact)**
+
+_Press start to continue._
+
 </div>
